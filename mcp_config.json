@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "rarylib": {
+      "url": "https://rarylib.app/api/mcp"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "rarylib",
+  "displayName": "RaryLib",
+  "version": "1.0.0",
+  "description": "Search films, series, anime, books, games, albums and art, see where to watch in France, releases and guides. Link an account for your library.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Find Dune and tell me where to watch it.",
+    "Which films come out this week?",
+    "What should I watch after Interstellar and Arrival?"
+  ],
+  "author": {
+    "name": "Lumyo Studio",
+    "url": "https://rarylib.app"
+  },
+  "homepage": "https://rarylib.app/connecter-claude",
+  "license": "Proprietary",
+  "keywords": [
+    "films",
+    "series",
+    "books",
+    "games",
+    "catalogue"
+  ],
+  "repository": "https://github.com/lucas77090/rarylib-plugin"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "rarylib",
+  "version": "1.0.0",
+  "description": "Search films, series, anime, books, games, albums and art, see where to watch in France, releases and guides. Link an account for your library.",
+  "mcpServers": {
+    "rarylib": {
+      "httpUrl": "https://rarylib.app/api/mcp"
+    }
+  }
+}
