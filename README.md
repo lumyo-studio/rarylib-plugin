@@ -18,7 +18,7 @@ Catalogue texts and guides are in French. Platform availability covers France on
 
 ## Install
 
-- Skills only, in any agent that reads skills: `npx skills add lucas77090/rarylib-plugin`
-- Antigravity: `agy plugin install https://github.com/lucas77090/rarylib-plugin`
-- Gemini CLI: `gemini extensions install https://github.com/lucas77090/rarylib-plugin`
+- Skills only, in any agent that reads skills: `npx skills add lumyo-studio/rarylib-plugin`
+- Antigravity: `agy plugin install https://github.com/lumyo-studio/rarylib-plugin`
+- Gemini CLI: `gemini extensions install https://github.com/lumyo-studio/rarylib-plugin`
 - Any other MCP client: add the server URL above as a remote (Streamable HTTP) MCP server.
