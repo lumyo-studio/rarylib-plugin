@@ -8,8 +8,17 @@ Search films, series, anime, books, games, albums and art, see where to watch in
 - Documentation: https://rarylib.app/connecter-claude
 - Publisher: Lumyo Studio, https://rarylib.app
 
+## Skills
+
+- **where-to-watch**: "Where can I watch Inception?", "A comedy under 100 minutes on Netflix". Gives the subscription platforms in France, with their source.
+- **watch-and-reading-order**: "In what order should I read Dune?", "Where do I start with Star Wars?". Gives the order without spoilers and links the matching RaryLib guide.
+- **get-started**: how to use the RaryLib tools well.
+
+Catalogue texts and guides are in French. Platform availability covers France only and comes from JustWatch through TMDB. Privacy: https://rarylib.app/legal/confidentialite
+
 ## Install
 
+- Skills only, in any agent that reads skills: `npx skills add lucas77090/rarylib-plugin`
 - Antigravity: `agy plugin install https://github.com/lucas77090/rarylib-plugin`
 - Gemini CLI: `gemini extensions install https://github.com/lucas77090/rarylib-plugin`
 - Any other MCP client: add the server URL above as a remote (Streamable HTTP) MCP server.
