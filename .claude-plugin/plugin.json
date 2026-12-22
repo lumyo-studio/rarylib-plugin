@@ -9,7 +9,7 @@
   },
   "homepage": "https://rarylib.app/connecter-claude",
   "repository": "https://github.com/lucas77090/rarylib-plugin",
-  "privacyPolicyUrl": "https://rarylib.app/legal/confidentialite",
+  "privacyPolicyUrl": "https://rarylib.app/en/privacy",
   "license": "Proprietary",
   "keywords": ["movies", "series", "anime", "books", "games", "where to watch", "watch order", "reading order", "France"],
   "mcpServers": {

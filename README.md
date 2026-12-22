@@ -14,7 +14,7 @@ Search films, series, anime, books, games, albums and art, see where to watch in
 - **watch-and-reading-order**: "In what order should I read Dune?", "Where do I start with Star Wars?". Gives the order without spoilers and links the matching RaryLib guide.
 - **get-started**: how to use the RaryLib tools well.
 
-Catalogue texts and guides are in French. Platform availability covers France only and comes from JustWatch through TMDB. Privacy: https://rarylib.app/legal/confidentialite
+Catalogue texts and guides are in French. Platform availability covers France only and comes from JustWatch through TMDB. Privacy: https://rarylib.app/en/privacy
 
 ## Install
 
