@@ -4,6 +4,7 @@
   "displayName": "RaryLib",
   "version": "1.1.1",
   "description": "Search films, series, anime, books, games, albums and art, see where to watch in France, releases and guides. Link an account for your library.",
+  "logo": "assets/logo.png",
   "suggestedPrompts": [
     "Find Dune and tell me where to watch it.",
     "Which films come out this week?",
